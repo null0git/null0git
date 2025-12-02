@@ -74,7 +74,7 @@
   &nbsp;
   <a href="https://github.com/null0git/AKIPS"><img src="https://github-readme-card.vercel.app/api/pin/?username=null0git&repo=AKIPS&theme=radical" alt="AKIPS" /></a>
   &nbsp;
-  <a href="https://github.com/null0git/ai-html-gen"><img src="https://github-readme-card.vercel.app/api/pin/?username=null0git&repo=ai-html-gen&theme=radical" alt="AI HTML Generator" /></a>
+  <a href="https://github.com/null0git/jspress"><img src="https://github-readme-card.vercel.app/api/pin/?username=null0git&repo=jspress&theme=radical" alt="jspress" /></a>
 </p>
 
 ---
